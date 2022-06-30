@@ -1,5 +1,7 @@
 # aviutl_dark.exe の作成方法
 
+1. 作成済みの aviutl_dark.exe と aviutl_dark.exe.manifest があれば削除します。
+
 1. [CreateDark.zip](https://github.com/hebiiro/AviUtl-Plugin-DarkenWindow/files/8757988/CreateDark.zip) をダウンロードして解凍します。(DarkenWindow に同梱されている場合はダウンロードする必要はありません)
 
 1. CreateDark.exe を実行します。
