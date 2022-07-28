@@ -1,6 +1,7 @@
 # aviutl_dark.exe の作成方法
 
-1. 作成済みの aviutl_dark.exe と aviutl_dark.exe.manifest があれば削除します。削除したあと、一旦 PC を再起動してください。
+1. 作成済みの aviutl_dark.exe と aviutl_dark.exe.manifest があれば削除します。<br>
+削除したあと、一旦 PC を再起動してください。
 
 1. DarkenWindow に同梱されている CreateDark.exe を実行します。
 
